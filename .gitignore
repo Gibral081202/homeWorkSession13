@@ -1,0 +1,15 @@
+/node_modules
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# WDIO / Appium files
+.tmp/
+appium.log
+errorLogs/
+reports/
